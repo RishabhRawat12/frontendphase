@@ -1,0 +1,65 @@
+{
+    "errors": [],
+    "tokens": [
+        {
+            "col": 1,
+            "lexeme": "int",
+            "line": 1,
+            "type": "KEYWORD_INT"
+        },
+        {
+            "col": 5,
+            "lexeme": "a",
+            "line": 1,
+            "type": "IDENTIFIER"
+        },
+        {
+            "col": 6,
+            "lexeme": "=",
+            "line": 1,
+            "type": "ASSIGN"
+        },
+        {
+            "col": 7,
+            "lexeme": "10",
+            "line": 1,
+            "type": "NUMBER"
+        },
+        {
+            "col": 9,
+            "lexeme": ";",
+            "line": 1,
+            "type": "SEMICOLON"
+        },
+        {
+            "col": 1,
+            "lexeme": "b",
+            "line": 2,
+            "type": "IDENTIFIER"
+        },
+        {
+            "col": 2,
+            "lexeme": "=",
+            "line": 2,
+            "type": "ASSIGN"
+        },
+        {
+            "col": 3,
+            "lexeme": "2",
+            "line": 2,
+            "type": "NUMBER"
+        },
+        {
+            "col": 4,
+            "lexeme": ";",
+            "line": 2,
+            "type": "SEMICOLON"
+        },
+        {
+            "col": 5,
+            "lexeme": "",
+            "line": 2,
+            "type": "END_OF_FILE"
+        }
+    ]
+}

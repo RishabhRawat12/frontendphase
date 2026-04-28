@@ -1,0 +1,4 @@
+header main
+result = 20
+return result
+end function

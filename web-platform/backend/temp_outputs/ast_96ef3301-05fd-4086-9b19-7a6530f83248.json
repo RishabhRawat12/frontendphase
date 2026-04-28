@@ -1,0 +1,10 @@
+{
+    "ast": [],
+    "errors": [
+        {
+            "col": 1,
+            "line": 2,
+            "message": "Missing ';'"
+        }
+    ]
+}

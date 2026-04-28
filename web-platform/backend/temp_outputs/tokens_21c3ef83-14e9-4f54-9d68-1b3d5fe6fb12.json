@@ -1,0 +1,119 @@
+{
+    "errors": [],
+    "tokens": [
+        {
+            "col": 1,
+            "lexeme": "int",
+            "line": 1,
+            "type": "KEYWORD_INT"
+        },
+        {
+            "col": 5,
+            "lexeme": "main",
+            "line": 1,
+            "type": "IDENTIFIER"
+        },
+        {
+            "col": 9,
+            "lexeme": "(",
+            "line": 1,
+            "type": "LEFT_PAREN"
+        },
+        {
+            "col": 10,
+            "lexeme": ")",
+            "line": 1,
+            "type": "RIGHT_PAREN"
+        },
+        {
+            "col": 12,
+            "lexeme": "{",
+            "line": 1,
+            "type": "LEFT_BRACE"
+        },
+        {
+            "col": 5,
+            "lexeme": "int",
+            "line": 2,
+            "type": "KEYWORD_INT"
+        },
+        {
+            "col": 9,
+            "lexeme": "result",
+            "line": 2,
+            "type": "IDENTIFIER"
+        },
+        {
+            "col": 16,
+            "lexeme": "=",
+            "line": 2,
+            "type": "ASSIGN"
+        },
+        {
+            "col": 18,
+            "lexeme": "5",
+            "line": 2,
+            "type": "NUMBER"
+        },
+        {
+            "col": 20,
+            "lexeme": "+",
+            "line": 2,
+            "type": "PLUS"
+        },
+        {
+            "col": 22,
+            "lexeme": "5",
+            "line": 2,
+            "type": "NUMBER"
+        },
+        {
+            "col": 24,
+            "lexeme": "+",
+            "line": 2,
+            "type": "PLUS"
+        },
+        {
+            "col": 26,
+            "lexeme": "10",
+            "line": 2,
+            "type": "NUMBER"
+        },
+        {
+            "col": 28,
+            "lexeme": ";",
+            "line": 2,
+            "type": "SEMICOLON"
+        },
+        {
+            "col": 5,
+            "lexeme": "return",
+            "line": 3,
+            "type": "KEYWORD_RETURN"
+        },
+        {
+            "col": 12,
+            "lexeme": "result",
+            "line": 3,
+            "type": "IDENTIFIER"
+        },
+        {
+            "col": 18,
+            "lexeme": ";",
+            "line": 3,
+            "type": "SEMICOLON"
+        },
+        {
+            "col": 1,
+            "lexeme": "}",
+            "line": 4,
+            "type": "RIGHT_BRACE"
+        },
+        {
+            "col": 1,
+            "lexeme": "",
+            "line": 5,
+            "type": "END_OF_FILE"
+        }
+    ]
+}

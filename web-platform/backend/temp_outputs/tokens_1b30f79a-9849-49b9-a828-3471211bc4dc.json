@@ -1,0 +1,35 @@
+{
+    "errors": [],
+    "tokens": [
+        {
+            "col": 1,
+            "lexeme": "int",
+            "line": 1,
+            "type": "KEYWORD_INT"
+        },
+        {
+            "col": 5,
+            "lexeme": "a",
+            "line": 1,
+            "type": "IDENTIFIER"
+        },
+        {
+            "col": 6,
+            "lexeme": "=",
+            "line": 1,
+            "type": "ASSIGN"
+        },
+        {
+            "col": 8,
+            "lexeme": "10",
+            "line": 1,
+            "type": "NUMBER"
+        },
+        {
+            "col": 10,
+            "lexeme": "",
+            "line": 1,
+            "type": "END_OF_FILE"
+        }
+    ]
+}

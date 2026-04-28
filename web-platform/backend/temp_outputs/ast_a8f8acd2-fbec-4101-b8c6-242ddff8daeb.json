@@ -1,0 +1,23 @@
+{
+    "ast": [
+        {
+            "body": [
+                {
+                    "line": 1,
+                    "type": "ReturnStmt",
+                    "value": {
+                        "line": 1,
+                        "type": "NumberExpr",
+                        "value": 0
+                    }
+                }
+            ],
+            "line": 1,
+            "name": "main",
+            "params": [],
+            "returnType": "int",
+            "type": "FunctionStmt"
+        }
+    ],
+    "errors": []
+}

@@ -1,0 +1,30 @@
+{
+    "ast": [
+        {
+            "initializer": {
+                "line": 1,
+                "type": "NumberExpr",
+                "value": 10
+            },
+            "line": 1,
+            "name": "a",
+            "type": "DeclarationStmt",
+            "varType": "int"
+        },
+        {
+            "line": 2,
+            "target": {
+                "line": 2,
+                "name": "b",
+                "type": "VariableExpr"
+            },
+            "type": "AssignmentStmt",
+            "value": {
+                "line": 2,
+                "type": "NumberExpr",
+                "value": 2
+            }
+        }
+    ],
+    "errors": []
+}

@@ -1,0 +1,25 @@
+{
+    "semanticErrors": [
+        {
+            "col": 0,
+            "line": 2,
+            "message": "Variable 'b' not declared before assignment",
+            "type": "error"
+        },
+        {
+            "col": 0,
+            "line": 0,
+            "message": "WARNING: Unused variable: 'a'",
+            "type": "warning"
+        }
+    ],
+    "symbolTable": {
+        "a": {
+            "isFunction": false,
+            "line": 1,
+            "paramTypes": [],
+            "scope": "GLOBAL",
+            "type": "int"
+        }
+    }
+}

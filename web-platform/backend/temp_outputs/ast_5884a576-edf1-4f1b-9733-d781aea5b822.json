@@ -1,0 +1,16 @@
+{
+    "ast": [
+        {
+            "initializer": {
+                "line": 1,
+                "type": "NumberExpr",
+                "value": 1
+            },
+            "line": 1,
+            "name": "a",
+            "type": "DeclarationStmt",
+            "varType": "int"
+        }
+    ],
+    "errors": []
+}

@@ -1,0 +1,80 @@
+{
+    "ast": [
+        {
+            "body": [
+                {
+                    "initializer": {
+                        "line": 2,
+                        "type": "NumberExpr",
+                        "value": 10
+                    },
+                    "line": 2,
+                    "name": "x",
+                    "type": "DeclarationStmt",
+                    "varType": "int"
+                },
+                {
+                    "condition": {
+                        "left": {
+                            "line": 3,
+                            "name": "x",
+                            "type": "VariableExpr"
+                        },
+                        "line": 3,
+                        "op": ">",
+                        "right": {
+                            "line": 3,
+                            "type": "NumberExpr",
+                            "value": 5
+                        },
+                        "type": "BinaryExpr"
+                    },
+                    "elseBranch": [],
+                    "line": 3,
+                    "thenBranch": [
+                        {
+                            "line": 4,
+                            "target": {
+                                "line": 4,
+                                "name": "x",
+                                "type": "VariableExpr"
+                            },
+                            "type": "AssignmentStmt",
+                            "value": {
+                                "left": {
+                                    "line": 4,
+                                    "name": "x",
+                                    "type": "VariableExpr"
+                                },
+                                "line": 4,
+                                "op": "+",
+                                "right": {
+                                    "line": 4,
+                                    "type": "NumberExpr",
+                                    "value": 1
+                                },
+                                "type": "BinaryExpr"
+                            }
+                        }
+                    ],
+                    "type": "IfStmt"
+                },
+                {
+                    "line": 6,
+                    "type": "ReturnStmt",
+                    "value": {
+                        "line": 6,
+                        "name": "x",
+                        "type": "VariableExpr"
+                    }
+                }
+            ],
+            "line": 1,
+            "name": "main",
+            "params": [],
+            "returnType": "int",
+            "type": "FunctionStmt"
+        }
+    ],
+    "errors": []
+}

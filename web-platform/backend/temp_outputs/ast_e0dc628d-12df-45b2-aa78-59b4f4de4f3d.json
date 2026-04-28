@@ -1,0 +1,26 @@
+{
+    "ast": [
+        {
+            "initializer": {
+                "left": {
+                    "line": 1,
+                    "type": "NumberExpr",
+                    "value": 2
+                },
+                "line": 1,
+                "op": "+",
+                "right": {
+                    "line": 1,
+                    "type": "NumberExpr",
+                    "value": 3
+                },
+                "type": "BinaryExpr"
+            },
+            "line": 1,
+            "name": "a",
+            "type": "DeclarationStmt",
+            "varType": "int"
+        }
+    ],
+    "errors": []
+}
