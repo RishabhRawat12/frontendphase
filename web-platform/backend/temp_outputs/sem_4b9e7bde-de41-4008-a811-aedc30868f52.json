@@ -1,0 +1,12 @@
+{
+    "semanticErrors": [],
+    "symbolTable": {
+        "main": {
+            "isFunction": true,
+            "line": 1,
+            "paramTypes": [],
+            "scope": "GLOBAL",
+            "type": "int"
+        }
+    }
+}

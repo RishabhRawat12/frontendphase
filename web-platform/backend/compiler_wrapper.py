@@ -2,9 +2,12 @@ import subprocess
 import os
 import json
 import uuid
+from dotenv import load_dotenv
 
-COMPILER_PATH = os.path.abspath("../../Compiler-Design/my_compiler.exe")
-OUTPUT_DIR = os.path.abspath("./temp_outputs")
+load_dotenv()
+
+COMPILER_PATH = os.environ.get("COMPILER_PATH", os.path.abspath("../../Compiler-Design/my_compiler.exe"))
+OUTPUT_DIR = os.path.abspath(os.environ.get("COMPILER_OUTPUT_DIR", "./temp_outputs"))
 
 if not os.path.exists(OUTPUT_DIR):
     os.makedirs(OUTPUT_DIR)
@@ -23,6 +26,9 @@ def run_compiler(code):
         f.write(code)
 
     try:
+        if not os.path.isfile(COMPILER_PATH):
+            return {"error": f"Compiler executable not found at {COMPILER_PATH}"}
+
         # Construct command
         # Usage: <exe> <input> <tokens> <ast> <semantics> [tac_out] [tac_raw_out]
         cmd = [
